@@ -26,6 +26,9 @@ The purpose of this project is to develop a multi-class classification model usi
 | strawberries| sweetpotato   | tomato       | turnip        | water-guava   |
 | watermelon  |               |              |               |               |
 
+## Dataset
+The dataset is not included in the repository due to its large size.
+Download it here: [Google Drive](https://drive.google.com/drive/folders/1vxwtfb3yFiF_mJXHkiFvVP0U9mvDcnhv?usp=sharing)
 ---
 
 ## Testing the Model
